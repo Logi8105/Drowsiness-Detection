@@ -1,0 +1,17 @@
+# Flask is the web framework used to serve the application and stream video.
+Flask~=2.2.2
+
+# OpenCV is used for all computer vision tasks: capturing video from the webcam,
+# image processing (color conversion, resizing), and rendering text/graphics.
+opencv-python~=4.7.0
+
+# NumPy is a fundamental package for numerical computing, used to handle
+# image data as multi-dimensional arrays. It is a core dependency for OpenCV and TensorFlow.
+numpy~=1.23.5
+
+# MediaPipe is used for high-fidelity, real-time face landmark detection.
+mediapipe~=0.9.1
+
+# TensorFlow is the deep learning framework used to load and run the
+# pre-trained Keras model for eye state classification.
+tensorflow~=2.11.0
